@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kowshika K — Portfolio</title>
+  <meta name="description" content="Portfolio of Kowshika K — B.E Electronics & Communication Engineering student specializing in Embedded Systems, IoT, Machine Learning, Frontend & Backend Development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="assets/profile-avatar.jpg" />
+  <link rel="stylesheet" href="styles.css?v=14" />
+</head>
+<body>
+  <!-- Sticky Minimal Navigation -->
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand" aria-label="Kowsi Home">
+        <img
+          src="assets/profile-avatar.jpg"
+          alt="Kowshika K profile photo"
+          class="nav-avatar"
+          width="36"
+          height="36"
+        />
+        <span>KOWSI<span class="nav-brand-dot">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#hero" data-section="hero"><span>01</span> Hero</a>
+        <a href="#about" data-section="about"><span>02</span> About</a>
+        <a href="#experience" data-section="experience"><span>03</span> Experience</a>
+        <a href="#projects" data-section="projects"><span>04</span> Projects</a>
+        <a href="#highlights" data-section="highlights"><span>05</span> Beyond</a>
+        <a href="#contact" data-section="contact"><span>06</span> Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#hero"><span>01</span> Hero</a>
+      <a href="#about"><span>02</span> About Me</a>
+      <a href="#experience"><span>03</span> Experience &amp; Skills</a>
+      <a href="#projects"><span>04</span> My Projects</a>
+      <a href="#highlights"><span>05</span> Beyond Code</a>
+      <a href="#contact"><span>06</span> Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 — HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <!-- Transparent Tree Branches Artwork (sky background removed) -->
+      <img
+        src="assets/hero-tree.png"
+        alt=""
+        aria-hidden="true"
+        class="hero-tree-art"
+      />
+      <div class="container hero-container">
+        <div class="hero-meta-top reveal">
+          <span class="section-index">01 — HERO</span>
+        </div>
+
+        <div class="hero-stage" id="heroStage">
+          <!-- Floating Year Badge -->
+          <span class="hero-year" aria-hidden="true" data-parallax="0.04">'26</span>
+
+          <!-- Cut-Out Staggered PORTFOLIO Wordmark -->
+          <h1 class="hero-wordmark" aria-label="Kowsi Portfolio 2026">
+            <span class="letter l-p" style="--rot: -6deg; --ty: 18px;" aria-hidden="true">P</span>
+            <span class="letter l-o1" style="--rot: 4deg; --ty: 8px;" aria-hidden="true">O</span>
+            <span class="letter l-r" style="--rot: -8deg; --ty: -2px;" aria-hidden="true">R</span>
+            <span class="letter l-t" style="--rot: 5deg; --ty: -26px;" aria-hidden="true">T</span>
+            <span class="letter l-f" style="--rot: -10deg; --ty: -10px;" aria-hidden="true">f</span>
+            <span class="letter l-o2" style="--rot: 6deg; --ty: 14px;" aria-hidden="true">O</span>
+            <span class="letter l-l" style="--rot: -5deg; --ty: 6px;" aria-hidden="true">L</span>
+            <span class="letter l-i" style="--rot: 8deg; --ty: -8px;" aria-hidden="true">i</span>
+            <span class="letter l-o3" style="--rot: -4deg; --ty: 16px;" aria-hidden="true">O</span>
+          </h1>
+
+          <!-- Name Eyebrow tucked below P-O -->
+          <div class="hero-name-tag">
+            <span class="hero-name">KOWSHIKA K</span>
+            <span class="hero-role">Embedded · IoT · Full-Stack</span>
+          </div>
+
+          <!-- Center Character Portrait (Waving + Laptop) -->
+          <div class="hero-portrait-wrap" data-parallax="-0.025">
+            <img
+              src="assets/hero-waving.png"
+              alt="Kowsi waving hello while holding a laptop"
+              class="hero-portrait"
+              width="816"
+              height="1035"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="section-divider"></div>
+    </section>
+
+    <!-- 02 — ABOUT ME -->
+    <section id="about" class="about-section">
+      <!-- Transparent Tree Branches Artwork (right side) -->
+      <img
+        src="assets/about-tree.png"
+        alt=""
+        aria-hidden="true"
+        class="about-tree-art"
+      />
+      <div class="container about-grid">
+        <!-- Hanging Lanyard ID Card -->
+        <div class="lanyard-column reveal">
+          <div class="lanyard-assembly lanyard-photo-mode" id="lanyardAssembly">
+            <img
+              src="assets/id-card.png"
+              alt="Kowsi hanging lanyard ID card"
+              class="id-card-full-img"
+              width="799"
+              height="1890"
+            />
+          </div>
+        </div>
+
+        <!-- Bio Content -->
+        <div class="about-content reveal">
+          <div class="eyebrow-row">
+            <span class="section-index">02 — ABOUT ME</span>
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2 class="about-heading">
+            Hey, I’m <span class="accent-taupe">Kowshika!</span>
+          </h2>
+
+          <p class="about-bio">
+            <strong>An engineer by education, a developer by passion, and an innovator at heart.</strong>
+          </p>
+
+          <p class="about-bio">
+            I love exploring technology, building smart solutions, and bringing creative ideas to life. From embedded systems and IoT to full-stack web development, I’m always excited to learn, experiment, and create something meaningful.
+          </p>
+
+          <p class="about-bio secondary">
+            <strong>Curious to explore. Passionate to create. Ready to innovate.</strong>
+          </p>
+
+          <div class="about-highlights-wrap">
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-value">03</span>
+                <span class="highlight-label">Core<br/>Projects</span>
+              </div>
+              <div class="highlight-divider" aria-hidden="true"></div>
+              <div class="highlight-item">
+                <span class="highlight-value">03</span>
+                <span class="highlight-label">Internships<br/>&amp; Experience</span>
+              </div>
+              <div class="highlight-divider" aria-hidden="true"></div>
+              <div class="highlight-item">
+                <span class="highlight-value">7.9</span>
+                <span class="highlight-label">B.E CGPA<br/>(Up to 6th Sem)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5cm Left-to-Right Walking Video Lane (right under stats only) -->
+          <div class="full-walk-lane" id="walkLane" aria-label="Animated walk of Kowsi from left to right">
+            <video
+              id="walkVideo"
+              class="full-walk-video"
+              autoplay
+              muted
+              playsinline
+              preload="auto"
+            >
+              <source src="assets/walk-about.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — EXPERIENCE & SKILLS -->
+    <section id="experience" class="experience-section">
+      <img src="assets/about-tree.png" alt="" aria-hidden="true" class="section-tree-art tree-right" />
+      <div class="container">
+        <div class="eyebrow-row reveal">
+          <span class="section-index">03 — EXPERIENCE &amp; SKILLS</span>
+          <span class="eyebrow-line"></span>
+          <div class="resume-actions">
+            <button type="button" class="resume-btn" data-resume-open>View Resume</button>
+            <a href="assets/Kowshika_K_Resume.pdf" download="Kowshika_K_Resume.pdf" class="resume-btn primary">Download ↓</a>
+          </div>
+        </div>
+
+        <div class="exp-grid exp-grid-with-character">
+          <!-- Column 1: Work Experience & Internships -->
+          <div class="exp-col reveal">
+            <h3 class="exp-col-title">Experience &amp; Internships</h3>
+            <ul class="exp-list">
+              <li class="exp-item">
+                <div class="exp-role">Developer Intern at<br/><strong>Echo Digital Works</strong></div>
+                <div class="exp-meta">6 Months · Frontend &amp; Backend · 3 Real-Time Projects</div>
+              </li>
+              <li class="exp-item">
+                <div class="exp-role">Embedded Systems Intern at<br/><strong>Enthu Technology Solutions India Pvt. Ltd.</strong></div>
+                <div class="exp-meta">2 Weeks · Microcontrollers &amp; Circuit Design</div>
+              </li>
+              <li class="exp-item">
+                <div class="exp-role">Internet of Things (IoT) Intern at<br/><strong>Techvolt Software Pvt. Ltd.</strong></div>
+                <div class="exp-meta">2 Weeks · Sensors, Wireless &amp; Cloud Monitoring</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Education -->
+          <div class="exp-col reveal">
+            <h3 class="exp-col-title">Education</h3>
+            <ul class="exp-list">
+              <li class="exp-item">
+                <div class="exp-role"><strong>B.E — Electronics &amp; Communication Engg.</strong><br/>K.S. Rangasamy College of Technology</div>
+                <div class="exp-meta">Anna University · 2023 – 2027 · CGPA: 7.9 (6th Sem)</div>
+              </li>
+              <li class="exp-item">
+                <div class="exp-role"><strong>HSC — State Board</strong><br/>Wisdom Gates Matriculation Hr. Sec. School</div>
+                <div class="exp-meta">03/2023 · 67.6%</div>
+              </li>
+              <li class="exp-item">
+                <div class="exp-role"><strong>SSLC — State Board</strong><br/>Golden Rays Matriculation School</div>
+                <div class="exp-meta">05/2021 · 100%</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Domain Skills & Interests -->
+          <div class="exp-col exp-col-last reveal">
+            <h3 class="exp-col-title">Skills &amp; Domain Stack</h3>
+            <div class="software-grid" role="list" aria-label="Technical skills">
+              <div class="sw-badge sw-py" role="listitem" title="Python">Py<span class="sw-tooltip">Python</span></div>
+              <div class="sw-badge sw-ml" role="listitem" title="Machine Learning">ML<span class="sw-tooltip">Machine Learning</span></div>
+              <div class="sw-badge sw-iot" role="listitem" title="Internet of Things">IoT<span class="sw-tooltip">IoT</span></div>
+              <div class="sw-badge sw-emb" role="listitem" title="Embedded Systems">Em<span class="sw-tooltip">Embedded Systems</span></div>
+              <div class="sw-badge sw-plc" role="listitem" title="PLC">PLC<span class="sw-tooltip">PLC</span></div>
+              <div class="sw-badge sw-html" role="listitem" title="HTML5">H5<span class="sw-tooltip">HTML5</span></div>
+              <div class="sw-badge sw-css" role="listitem" title="CSS3">C3<span class="sw-tooltip">CSS3</span></div>
+              <div class="sw-badge sw-js" role="listitem" title="JavaScript">JS<span class="sw-tooltip">JavaScript</span></div>
+              <div class="sw-badge sw-be" role="listitem" title="Backend Development">BE<span class="sw-tooltip">Backend</span></div>
+              <div class="sw-badge sw-de" role="listitem" title="Design Engineer">DE<span class="sw-tooltip">Design Engineer</span></div>
+            </div>
+
+            <h3 class="exp-col-title skills-subtitle">Areas of Interest</h3>
+            <div class="skill-tags">
+              <span>Machine Learning</span>
+              <span>Embedded Dev</span>
+              <span>IoT Products</span>
+              <span>Python Developer</span>
+              <span>Frontend</span>
+              <span>Backend</span>
+              <span>PLC</span>
+              <span>Design Engineer</span>
+            </div>
+          </div>
+
+          <!-- Column 4: Character Illustration (Holding Notebook) -->
+          <div class="exp-character-col reveal">
+            <img
+              src="assets/exp-notebook.png"
+              alt="Kowsi holding a notebook"
+              class="exp-character-img"
+              width="772"
+              height="1840"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — MY PROJECTS -->
+    <section id="projects" class="projects-section">
+      <img src="assets/about-tree.png" alt="" aria-hidden="true" class="section-tree-art tree-left" />
+      <div class="container">
+        <div class="eyebrow-row reveal">
+          <span class="section-index">04 — MY PROJECTS</span>
+          <span class="eyebrow-line"></span>
+          <a href="https://github.com/kowshika1912" target="_blank" rel="noopener noreferrer" class="resume-btn">GitHub Profile ↗</a>
+        </div>
+
+        <!-- Giant Outlined Header with Presenting Character + Floating Number Badges -->
+        <div class="projects-header-stage reveal">
+          <div class="projects-presenter">
+            <img
+              src="assets/projects-present.png"
+              alt="Kowsi presenting her projects"
+              class="projects-presenter-img"
+              width="1048"
+              height="910"
+            />
+          </div>
+          <div class="content-word-wrap" aria-label="Projects Overview">
+            <div class="content-outline-word" aria-hidden="true">CONTENT</div>
+            <button class="floating-num fn-1" data-project-open="0" type="button" aria-label="Open project 1 Attendance System">01</button>
+            <button class="floating-num fn-2" data-project-open="1" type="button" aria-label="Open project 2 Food Ordering System">02</button>
+            <button class="floating-num fn-3" data-project-open="2" type="button" aria-label="Open project 3 Hospital Management System">03</button>
+            <button class="floating-num fn-4" data-project-open="3" type="button" aria-label="Open project 4 IoT Smart Monitoring">04</button>
+            <button class="floating-num fn-5" data-project-open="4" type="button" aria-label="Open project 5 Embedded Systems Lab">05</button>
+          </div>
+        </div>
+
+        <!-- 5-Column Vertical Color-Blocked Project Strips -->
+        <div class="project-strips-grid">
+          <!-- 01 ATTENDANCE SYSTEM (Cobalt Blue) -->
+          <article class="project-strip reveal" style="--strip-bg: #3D6EC9;" data-project-open="0" tabindex="0" role="button" aria-label="View project: Student Attendance Management System">
+            <div class="strip-visual strip-visual-1">
+              <div class="mockup-phone phone-1a">
+                <div class="mp-notch"></div>
+                <div class="mp-screen sanora-screen-a">
+                  <div class="mini-nav"><span>ATTEND</span><span>≡</span></div>
+                  <div class="mini-hero-blue">
+                    <small>CLASS LOG</small>
+                    <strong>94% Today</strong>
+                  </div>
+                  <div class="mini-grid-2">
+                    <div class="mini-tile" style="background:#dce6f7"></div>
+                    <div class="mini-tile" style="background:#e9e4dc"></div>
+                  </div>
+                  <div class="mini-btn-dark">Export Report</div>
+                </div>
+              </div>
+              <div class="mockup-phone phone-1b">
+                <div class="mp-notch"></div>
+                <div class="mp-screen sanora-screen-b">
+                  <div class="mini-photo-block"></div>
+                  <div class="mini-line w-80"></div>
+                  <div class="mini-line w-55"></div>
+                  <div class="mini-price-row"><span>48/51</span><span class="mini-pill-sm">Save</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="strip-number" aria-hidden="true">1</div>
+            <div class="strip-mobile-title">ATTENDANCE</div>
+            <div class="strip-hover-cta">View Case Study ↗</div>
+          </article>
+
+          <!-- 02 FOOD ORDERING SYSTEM (Warm Sand) -->
+          <article class="project-strip reveal" style="--strip-bg: #D5C9B6;" data-project-open="1" tabindex="0" role="button" aria-label="View project: Online Food Ordering System">
+            <div class="strip-visual strip-visual-2">
+              <div class="mockup-board board-2">
+                <div class="board-header">FOOD HUB</div>
+                <div class="board-sub">Menu &amp; Live Tracking</div>
+                <div class="board-icons-row">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="board-swatch-row">
+                  <i style="background:#2f2a24"></i>
+                  <i style="background:#8a7660"></i>
+                  <i style="background:#e4dacb"></i>
+                </div>
+                <div class="board-bar"></div>
+              </div>
+              <div class="mockup-phone phone-2a">
+                <div class="mp-notch"></div>
+                <div class="mp-screen atelier-screen">
+                  <div class="mini-nav dark-ink"><span>Menu</span><span>●</span></div>
+                  <div class="mini-card-sand"></div>
+                  <div class="mini-line dark w-70"></div>
+                  <div class="mini-line dark w-45"></div>
+                  <div class="mini-dots-row"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+            <div class="strip-number" aria-hidden="true">2</div>
+            <div class="strip-mobile-title">FOOD ORDERING</div>
+            <div class="strip-hover-cta">View Case Study ↗</div>
+          </article>
+
+          <!-- 03 HOSPITAL MANAGEMENT SYSTEM (Matcha Sage) -->
+          <article class="project-strip reveal" style="--strip-bg: #A5BE7A;" data-project-open="2" tabindex="0" role="button" aria-label="View project: Hospital Management System">
+            <div class="strip-visual strip-visual-3">
+              <div class="mockup-phone phone-3a">
+                <div class="mp-notch"></div>
+                <div class="mp-screen flow-screen">
+                  <div class="flow-chip">OPD · LIVE</div>
+                  <div class="flow-bars">
+                    <i style="height:40%"></i>
+                    <i style="height:75%"></i>
+                    <i style="height:55%"></i>
+                    <i style="height:90%"></i>
+                    <i style="height:68%"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="mockup-phone phone-3b">
+                <div class="mp-notch"></div>
+                <div class="mp-screen flow-screen-main">
+                  <div class="mini-nav dark-ink"><span>Care</span><span class="green-dot"></span></div>
+                  <div class="flow-stat">124<span>Patients</span></div>
+                  <div class="flow-list-row"><i></i><span>Dr. Slot · OK</span></div>
+                  <div class="flow-list-row"><i></i><span>Billing · Run</span></div>
+                  <div class="flow-list-row muted"><i></i><span>Lab · Queue</span></div>
+                </div>
+              </div>
+              <div class="mockup-phone phone-3c">
+                <div class="mp-notch"></div>
+                <div class="mp-screen flow-screen-flat">
+                  <div class="flow-pill-row"><span>Book</span><span>Bill</span></div>
+                  <div class="mini-line dark w-80"></div>
+                  <div class="mini-line dark w-55"></div>
+                </div>
+              </div>
+            </div>
+            <div class="strip-number" aria-hidden="true">3</div>
+            <div class="strip-mobile-title">HOSPITAL SYSTEM</div>
+            <div class="strip-hover-cta">View Case Study ↗</div>
+          </article>
+
+          <!-- 04 IoT SMART MONITORING (Coral Red) -->
+          <article class="project-strip reveal" style="--strip-bg: #F15950;" data-project-open="3" tabindex="0" role="button" aria-label="View internship: IoT Smart Monitoring">
+            <div class="strip-visual strip-visual-4">
+              <div class="mockup-laptop laptop-4">
+                <div class="laptop-lid">
+                  <div class="laptop-screen">
+                    <div class="akoda-nav"><span>IoT HUB</span><i></i><i></i><i></i></div>
+                    <div class="akoda-hero">
+                      <div class="akoda-copy">
+                        <strong>Cloud<br/>Sensors</strong>
+                        <span></span>
+                      </div>
+                      <div class="akoda-circle"></div>
+                    </div>
+                    <div class="akoda-strip">
+                      <i></i><i></i><i></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="laptop-base"></div>
+              </div>
+            </div>
+            <div class="strip-number" aria-hidden="true">4</div>
+            <div class="strip-mobile-title">IoT MONITORING</div>
+            <div class="strip-hover-cta">View Details ↗</div>
+          </article>
+
+          <!-- 05 EMBEDDED SYSTEMS LAB (Periwinkle Blue) -->
+          <article class="project-strip reveal" style="--strip-bg: #7B9CE6;" data-project-open="4" tabindex="0" role="button" aria-label="View internship: Embedded Systems Lab">
+            <div class="strip-visual strip-visual-5">
+              <div class="mockup-phone phone-5a">
+                <div class="mp-notch"></div>
+                <div class="mp-screen dry-screen-a">
+                  <div class="dry-brand">MCU<br/>LAB</div>
+                  <div class="dry-wave"></div>
+                </div>
+              </div>
+              <div class="mockup-phone phone-5b">
+                <div class="mp-notch"></div>
+                <div class="mp-screen dry-screen-b">
+                  <div class="dry-ring">
+                    <span>ON</span>
+                  </div>
+                  <div class="mini-line blue w-70"></div>
+                  <div class="mini-line blue w-45"></div>
+                  <div class="dry-pill">GPIO OK</div>
+                </div>
+              </div>
+            </div>
+            <div class="strip-number" aria-hidden="true">5</div>
+            <div class="strip-mobile-title">EMBEDDED LAB</div>
+            <div class="strip-hover-cta">View Details ↗</div>
+          </article>
+        </div>
+
+        <!-- Project Captions Row (aligned directly beneath strips) -->
+        <div class="project-captions-grid reveal">
+          <div class="project-caption" data-project-open="0" role="button" tabindex="0">
+            <h4>ATTENDANCE SYSTEM</h4>
+            <p>Digital student attendance tracking &amp; automated reports</p>
+          </div>
+          <div class="project-caption" data-project-open="1" role="button" tabindex="0">
+            <h4>FOOD ORDERING</h4>
+            <p>Browse menus, place orders &amp; track deliveries online</p>
+          </div>
+          <div class="project-caption" data-project-open="2" role="button" tabindex="0">
+            <h4>HOSPITAL SYSTEM</h4>
+            <p>Patient records, appointments, billing &amp; doctor schedules</p>
+          </div>
+          <div class="project-caption" data-project-open="3" role="button" tabindex="0">
+            <h4>IoT MONITORING</h4>
+            <p>Sensor interfacing, wireless &amp; cloud device monitoring</p>
+          </div>
+          <div class="project-caption" data-project-open="4" role="button" tabindex="0">
+            <h4>EMBEDDED SYSTEMS</h4>
+            <p>Microcontroller programming, hardware &amp; circuit design</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — STRENGTHS & BEYOND -->
+    <section id="highlights" class="highlights-section">
+      <img src="assets/about-tree.png" alt="" aria-hidden="true" class="section-tree-art tree-right" />
+      <div class="container">
+        <div class="eyebrow-row reveal">
+          <span class="section-index">05 — STRENGTHS &amp; BEYOND</span>
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <div class="highlights-header reveal">
+          <h2 class="highlights-heading">
+            What drives me <span class="accent-taupe">beyond code</span>
+          </h2>
+          <p class="highlights-sub">
+            The mindset, habits, and strengths I bring to every team, lab, and engineering challenge.
+          </p>
+        </div>
+
+        <div class="traits-grid">
+          <article class="trait-card reveal">
+            <span class="trait-num">01</span>
+            <h3>Positive Thinker</h3>
+            <p>Approaches tough debugging sessions and tight deadlines calmly with a solution-first mindset.</p>
+          </article>
+
+          <article class="trait-card reveal">
+            <span class="trait-num">02</span>
+            <h3>Leadership Skills</h3>
+            <p>Guides group projects clearly, supports teammates, and takes ownership from idea to delivery.</p>
+          </article>
+
+          <article class="trait-card reveal">
+            <span class="trait-num">03</span>
+            <h3>Clear Communicator</h3>
+            <p>Shares ideas concisely across hardware, software, and collaborative team discussions.</p>
+          </article>
+
+          <article class="trait-card reveal">
+            <span class="trait-num">04</span>
+            <h3>Quick Learner</h3>
+            <p>Picks up new frameworks, microcontrollers, and workflows fast across real-world projects.</p>
+          </article>
+        </div>
+
+        <div class="quick-facts-row reveal">
+          <div class="fact-chip">
+            <small>Languages</small>
+            <strong>English · Tamil</strong>
+          </div>
+          <div class="fact-chip">
+            <small>Hobby</small>
+            <strong>Playing Outdoor Games</strong>
+          </div>
+          <div class="fact-chip">
+            <small>Interests</small>
+            <strong>Embedded · IoT · Full-Stack · ML</strong>
+          </div>
+        </div>
+
+        <!-- Matte Black Bookend CTA Card (echoing 01 Hero) -->
+        <div class="closing-cta-card reveal">
+          <img
+            src="assets/hero-tree.png"
+            alt=""
+            aria-hidden="true"
+            class="closing-tree-art"
+          />
+          <div class="closing-cta-copy">
+            <span class="section-index closing-eyebrow">OPEN FOR OPPORTUNITIES</span>
+            <h3>Let’s build something <span>meaningful</span> together.</h3>
+          </div>
+          <div class="closing-cta-actions">
+            <button type="button" class="closing-btn primary" data-resume-open>
+              View Resume
+            </button>
+            <a href="assets/Kowshika_K_Resume.pdf" download="Kowshika_K_Resume.pdf" class="closing-btn">
+              Download PDF ↓
+            </a>
+            <a href="https://wa.me/919342806195" target="_blank" rel="noopener noreferrer" class="closing-btn">
+              WhatsApp ↗
+            </a>
+            <a href="https://www.linkedin.com/in/kowshika-k-3741b9292/" target="_blank" rel="noopener noreferrer" class="closing-btn">
+              LinkedIn ↗
+            </a>
+            <a href="https://github.com/kowshika1912" target="_blank" rel="noopener noreferrer" class="closing-btn">
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — CONTACT -->
+    <section id="contact" class="contact-section">
+      <img src="assets/about-tree.png" alt="" aria-hidden="true" class="section-tree-art tree-left" />
+      <div class="container">
+        <div class="eyebrow-row reveal">
+          <span class="section-index">06 — CONTACT</span>
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Editorial Intro & Reference-Style Social Rows -->
+          <div class="contact-info reveal">
+            <h2 class="contact-heading">
+              Let’s build something <span class="accent-taupe">thoughtful</span> together.
+            </h2>
+            <p class="contact-lead">
+              I’m always open to internships, software &amp; embedded projects, frontend/backend collaborations, and engineering roles. Reach out directly through any channel below.
+            </p>
+
+            <div class="contact-links-list">
+              <a href="https://www.linkedin.com/in/kowshika-k-3741b9292/" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                <span class="social-icon icon-in" aria-hidden="true">in</span>
+                <span class="social-meta">
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/kowshika-k-3741b9292</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="https://github.com/kowshika1912" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                <span class="social-icon icon-gh" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.36 6.84 9.72.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.95c.85 0 1.7.12 2.5.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <strong>GitHub</strong>
+                  <span>github.com/kowshika1912</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="contact-link-row email-row">
+                <span class="social-icon icon-mail" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                    <path d="M4 7.5 12 13l8-5.5" stroke="#EA4335" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="3.5" y="6" width="17" height="12" rx="2" stroke="#1F1F1F" stroke-width="1.8"/>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <strong>Email</strong>
+                  <a href="mailto:kowshika1912@gmail.com">kowshika1912@gmail.com</a>
+                </span>
+                <button type="button" class="copy-email-btn" id="copyEmailBtn" aria-label="Copy email address">Copy</button>
+              </div>
+
+              <a href="tel:+919342806195" class="contact-link-row">
+                <span class="social-icon icon-be" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <strong>Mobile</strong>
+                  <span>+91 93428 06195</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Kadayampatty+Omalur+Salem+636305+Tamil+Nadu" target="_blank" rel="noopener noreferrer" class="contact-link-row">
+                <span class="social-icon icon-gh" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <span class="social-meta">
+                  <strong>Location</strong>
+                  <span>Kadayampatty, Omalur, Salem – 636305</span>
+                </span>
+                <span class="social-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Desk Illustration + Frontend-Only Contact Form -->
+          <div class="contact-right-stack reveal">
+            <div class="contact-desk-wrap">
+              <img
+                src="assets/contact-desk.png"
+                alt="Kowsi working at her desk on a laptop with coffee and notebook"
+                class="contact-desk-img"
+                width="1350"
+                height="1758"
+              />
+            </div>
+            <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="senderName">Your Name</label>
+                  <input type="text" id="senderName" name="name" placeholder="e.g. Priya Sharma" required />
+                  <small class="field-error" id="nameError"></small>
+                </div>
+                <div class="form-field">
+                  <label for="senderEmail">Email Address</label>
+                  <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+                  <small class="field-error" id="emailError"></small>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label>What’s this about?</label>
+                <div class="topic-pills" role="radiogroup" aria-label="Message topic">
+                  <button type="button" class="topic-pill active" data-topic="Embedded / IoT">Embedded / IoT</button>
+                  <button type="button" class="topic-pill" data-topic="Full-Stack Web">Full-Stack</button>
+                  <button type="button" class="topic-pill" data-topic="Internship / Role">Internship</button>
+                  <button type="button" class="topic-pill" data-topic="Just Saying Hi">Say Hi</button>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me a bit about your project, idea, or role..." required></textarea>
+                <small class="field-error" id="messageError"></small>
+              </div>
+
+              <button type="submit" class="submit-btn" id="submitBtn">
+                <span class="btn-label">Send via WhatsApp</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </button>
+              <p class="form-note">Opens WhatsApp with your message pre-filled to +91 93428 06195.</p>
+            </form>
+
+            <!-- Success Confirmation State -->
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-badge">✓</div>
+              <h3>Ready on WhatsApp!</h3>
+              <p id="successText">Your message is pre-filled and opening in WhatsApp.</p>
+              <a href="https://wa.me/919342806195" target="_blank" rel="noopener noreferrer" class="submit-btn" id="openWhatsAppLink" style="margin-bottom: 12px; background: #25D366; color: #fff;">
+                Open WhatsApp Chat ↗
+              </a>
+              <button type="button" class="reset-form-btn" id="resetFormBtn">Send another message</button>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="footerYear">2026</span> <strong>Kowshika K</strong> — Designed &amp; built with intention.</p>
+      <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+        <a href="https://github.com/kowshika1912" target="_blank" rel="noopener noreferrer" class="back-top">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/kowshika-k-3741b9292/" target="_blank" rel="noopener noreferrer" class="back-top">LinkedIn ↗</a>
+        <a href="#hero" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel" id="modalPanel">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close case study">✕</button>
+      <div class="modal-banner" id="modalBanner">
+        <span class="modal-num" id="modalNum">01</span>
+        <div class="modal-banner-copy">
+          <span class="modal-category" id="modalCategory">E-Commerce · UI/UX</span>
+          <h3 id="modalTitle">SANORA</h3>
+          <p id="modalSubtitle">Website &amp; mobile UI for a contemporary apparel brand</p>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta-strip">
+          <div><small>Role</small><strong id="modalRole">Lead UI/UX Designer</strong></div>
+          <div><small>Timeline</small><strong id="modalTimeline">6 Weeks · 2025</strong></div>
+          <div><small>Tools</small><strong id="modalTools">Figma, HTML/CSS, JS</strong></div>
+        </div>
+
+        <div class="modal-columns">
+          <div>
+            <h4>The Challenge</h4>
+            <p id="modalChallenge"></p>
+          </div>
+          <div>
+            <h4>Design Solution</h4>
+            <p id="modalSolution"></p>
+          </div>
+        </div>
+
+        <div class="modal-outcomes" id="modalOutcomes"></div>
+
+        <div class="modal-footer-nav">
+          <button type="button" class="modal-nav-btn" id="modalPrev">← Previous</button>
+          <button type="button" class="modal-nav-btn primary" id="modalNext">Next Project →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Resume Viewer Modal -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal-panel resume-modal-panel">
+      <div class="resume-modal-header">
+        <div>
+          <span class="resume-modal-kicker">RESUME · PDF</span>
+          <h3 id="resumeModalTitle">Kowshika K — Resume</h3>
+        </div>
+        <div class="resume-modal-actions">
+          <a href="assets/Kowshika_K_Resume.pdf" target="_blank" rel="noopener noreferrer" class="resume-btn">Open Tab ↗</a>
+          <a href="assets/Kowshika_K_Resume.pdf" download="Kowshika_K_Resume.pdf" class="resume-btn primary">Download PDF ↓</a>
+          <button type="button" class="resume-close-btn" id="resumeModalClose" aria-label="Close resume preview">✕</button>
+        </div>
+      </div>
+      <div class="resume-frame-wrap">
+        <iframe
+          src="assets/Kowshika_K_Resume.pdf#view=FitH"
+          title="Kowshika K Resume PDF"
+          class="resume-iframe"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>
